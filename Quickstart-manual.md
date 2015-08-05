@@ -1,6 +1,4 @@
-For a basic explanation on how to get up and running, read [Installation and Usage](https://github.com/leob/ionic-quickstarter#installation-and-usage) in the README.
-
-This is enough to get you started in Development mode (with ```ionic serve```).
+For a basic explanation on how to get up and running, read [Installation and Usage](https://github.com/leob/ionic-quickstarter#installation-and-usage) in the README. This is enough to get you started in Development mode (with ```ionic serve```).
 
 Below we explain some finer details, notable on how to build and run in Production mode.
 
