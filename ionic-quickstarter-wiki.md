@@ -1,5 +1,7 @@
-Welcome to the ionic-quickstarter wiki!
+<h1 style="padding-left: 65px; height: 70px; padding-top: 12px !important;">ionic quickstarter</h1>
 
-In the near future, this Wiki will explain the fine details which I didn't put in the README.
+In this Wiki you can find all the details that I've left out of the README.
 
-T.B.D. - work in progress.
+* [[Quickstart manual]]
+* [[Todo and roadmap]]
+* [[Contributing]]
