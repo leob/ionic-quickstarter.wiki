@@ -7,6 +7,7 @@ For background information about the project, read my
 blog post</a>.
 
 * [[Quickstart manual]]
+* [[Cookbook]]
 * [[List of features]]
 * [[Todo and roadmap]]
 * [[Contributing]]
