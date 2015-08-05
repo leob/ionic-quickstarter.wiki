@@ -6,7 +6,7 @@ Ideas and contributions are welcome. Some ideas/guidelines:
 
 * If you've made a code fix or improvement, you can send a Pull Request.
 
-"""Note""": before creating and sending a Pull Request, it's a good idea to discuss your code change or proposal first.
+'''Note''': before creating and sending a Pull Request, it's a good idea to discuss your code change or proposal first.
 
 You can either email me (my email address is listed on my Github [main](https://github.com/leob) page), or you can raise an [issue](../issues).
 
