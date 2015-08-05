@@ -1,8 +1,6 @@
-This section contains ideas for smaller and bigger improvements.
+The starter app as it is now is only a beginning. This section contains ideas for smaller and bigger improvements.
 
 ## To do: smaller improvements
-
-The starter app as it is now is only a beginning. There are many potential improvements that I'm already aware of and that I would like to make in the short term. Some examples:
 
 * managing the modules and Javascript files is now a manual and error-prone task. There are techniques (e.g. require.js, browserify, gulp-inject, gulp-include-source etc) which can simplify this process. 
 * the required libraries (under lib/) are now hard-coded in the gulp.js file; it would be better to externalize them into a separate .json file
