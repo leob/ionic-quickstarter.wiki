@@ -1,5 +1,6 @@
+This section contains ideas for smaller and bigger improvements.
 
-## Possible improvements
+## To do: smaller improvements
 
 The starter app as it is now is only a beginning. There are many potential improvements that I'm already aware of and that I would like to make in the short term. Some examples:
 
@@ -11,7 +12,7 @@ The starter app as it is now is only a beginning. There are many potential impro
 * add end-to-end testing with Protractor and/or Appium 
 * on the UI (visual) side, use SASS to develop some example visual themes (styles); maybe add a set of 'kitchen sink' pages to demo all of the Ionic components
 
-## The ultimate vision
+## Roadmap: bigger improvements
 
 As said, while the Ionic team has done a fantastic job to make hybrid app development easier, I am convinced there is still room for improvement.
 
