@@ -4,12 +4,12 @@ This is enough to get you started in Development mode (with ```ionic serve```).
 
 Below we explain some finer details, notable on how to build and run in Production mode.
 
-## Building and runming in Production mode
+### Building and runming in Production mode
 
 In development mode (```ionic serve```).
 
-## Running in Development mode with 'real' service implementations (Parse, Ionic etc)
+### Running in Development mode with 'real' service implementations (Parse, Ionic etc)
 
-## Testing a production build with 'ionic serve' before running on a device
+### Testing a production build with 'ionic serve' before running on a device
 
-## Troubleshooting 'moduleErr' errors in a production build
+### Troubleshooting 'moduleErr' errors in a production build
