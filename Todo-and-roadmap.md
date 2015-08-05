@@ -10,7 +10,7 @@ The starter app as it is now is only a beginning. This section contains ideas fo
 * add end-to-end testing with Protractor and/or Appium 
 * on the UI (visual) side, use SASS to develop some example visual themes (styles); maybe add a set of 'kitchen sink' pages to demo all of the Ionic components
 
-## Roadmap: bigger improvements
+## Roadmap: bigger vision
 
 As said, while the Ionic team has done a fantastic job to make hybrid app development easier, I am convinced there is still room for improvement.
 
