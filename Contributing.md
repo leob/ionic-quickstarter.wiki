@@ -8,7 +8,7 @@ Ideas and contributions are welcome. Some ideas/guidelines:
 
 **Note**: before creating and sending a Pull Request, it's a good idea to discuss your code change or proposal first.
 
-You can either email me (my email address is listed on my Github [main](https://github.com/leob) page), or you can raise an [issue](../issues).
+You can either email me (my email address is listed on my Github [main](https://github.com/leob) page, on the left side under my profile picture), or you can raise an [issue](../issues).
 
 
 
