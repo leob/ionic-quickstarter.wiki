@@ -1,18 +1,18 @@
 Our naming conventions are loosely based on John Papa's [style guide](https://github.com/johnpapa/angular-styleguide#feature-file-names) (style [Y121](https://github.com/johnpapa/angular-styleguide#style-y121)).
 
-## Principles
+### Principles
 
-### Controller files
+#### Controller files
 
-### Router files
+#### Router files
 
-### Service files
+#### Service files
 
-### Service implementation files
+#### Service implementation files
 
-### Other component types (directives, etc)
+#### Other component types (directives, etc)
 
-### General files (no type)
+#### General files (no type)
 
 
 
