@@ -9,5 +9,6 @@ blog post</a>.
 * [[Quickstart manual]]
 * [[Common recipes]]
 * [[List of features]]
+* [[Naming conventions]]
 * [[Todo and roadmap]]
 * [[Contributing]]
