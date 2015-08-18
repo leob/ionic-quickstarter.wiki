@@ -6,6 +6,8 @@ Below we explain some finer details, notable on how to build and run in Producti
 
 #### Testing a production build with 'ionic serve' before running on a device
 
+#### Testing a production build with 'ionic upload' and the Ionic View app on a device
+
 #### Running in Development mode with 'real' service implementations (Parse, Ionic etc)
 
 #### Troubleshooting 'moduleErr' errors in a production build
