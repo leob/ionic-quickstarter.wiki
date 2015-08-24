@@ -9,6 +9,10 @@ Make sure your machine has python installed. Type python in the command line you
 
 > Note that you may also need to add python to your path, especially if you are installing on Windows and running from PowerShell.
 
+You will also need the Java Runtime Environment. Web driver will prompt you to install it, if you don't have it already installed. 
+
+> If you're on a Mac, make sure you install the JRE from Apple, not Oracle. See here: https://support.apple.com/kb/DL1572
+
 Finally, you don't need to install protractor globally. The provided protractor configuration will install a local copy of protractor, along with any necessary web driver plugins.
 
 ## Test structure
