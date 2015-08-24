@@ -7,7 +7,6 @@ For background information about the project, read my
 blog post</a>.
 
 * [[Quickstart manual]]
-* [[E2E testing]]
 * [[Common recipes]]
 * [[List of features]]
 * [[Naming conventions]]
