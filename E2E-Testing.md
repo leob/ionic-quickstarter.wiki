@@ -2,26 +2,14 @@
 
 > Note: This is currently a work in progress at github.com/tjaffri/ionic-quickstarter.
 
-The project is set up for basic end to end (E2E) testing via protractor. You can read more about protractor at: http://angular.github.io/protractor/#/tutorial
+The project is set up for basic end to end (E2E) testing via protractor. You can read more about protractor [here](http://angular.github.io/protractor/#/tutorial).
 
 ## Machine Setup
-Start by ensuring protractor is installed.
-```
-npm install -g protractor
-```
+Make sure your machine has python installed. Type python in the command line you use for building, and if it is not found, please install python from python.org.
 
-> Note: You might see some python errors during this install. These are likely benign. [See here](https://github.com/angular/protractor/issues/1969).
+> Note that you may also need to add python to your path, especially if you are installing on Windows and running from PowerShell.
 
-Use the web manager to install the chrome-driver and selenium server.
-```
-web-driver update
-```
-
-> Note: This might fail for you with an error indicating web-driver was not found. If so, try running:
-```
->    npm install -g webdriver-manager
->    web-driver-manager update
-```
+Finally, you don't need to install protractor globally. The provided protractor configuration will install a local copy of protractor, along with any necessary web driver plugins.
 
 ## Test structure
 
