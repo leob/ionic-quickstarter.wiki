@@ -28,17 +28,20 @@ http://www.chrisgmyr.com/2014/08/debugging-uncaught-error-injectormodulerr-in-an
 
 To debug and fix this error, you can follow these steps:
 
-1) In index-template.html change "ionicbundle" from 'ionic.bundle.min.js' to 'ionic.bundle.js'  
+1) In index-template.html change ```ionicbundle``` from ```ionic.bundle.min.js``` to ```ionic.bundle.js```  
 
-2) Modify src/lib/ionic/js/'ionic.bundle.js as explained here:
+2) Modify ```src/lib/ionic/js/ionic.bundle.js``` as explained here:
+
     http://www.chrisgmyr.com/2014/08/debugging-uncaught-error-injectormodulerr-in-angularjs/
 
-3) In ionic.project, change "documentRoot" from "src" to "www"
+3) In ionic.project, change ```documentRoot``` from ```src``` to ```www```
 
 4) Execute:
-    ionic serve -c --browser google-chrome --nogulp
 
-   You should now see exactly why you are getting the blank screen (assuming it's a "moduleErr")
+   ```ionic serve -c --browser google-chrome --nogulp```
+
+   You should now see exactly why you are getting the blank screen (assuming it's a "modulerr")
 
 5) Revert steps 1 and 3
-    (you can leave the ionic.bundle.js file from step 2 as-is so you can use it next time)
+
+   (you can leave the ```ionic.bundle.js``` file from step 2 as-is so you can use it next time)
