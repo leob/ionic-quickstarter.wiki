@@ -1,5 +1,3 @@
-#### Troubleshooting 'modulerr' errors in a production build
-
 Sometimes, especially after doing a production build (```gulp build```) and then running the app on a device (```ionic run```), you see nothing but a "white screen" without having any idea what happened.
 
 When running on an Android device, the first thing you can do is run ```adb logcat```. If you then see something like this:
