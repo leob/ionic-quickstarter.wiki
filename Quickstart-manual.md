@@ -38,7 +38,7 @@ To debug and fix this error, you can follow these steps:
 
    ```ionic serve -c --browser google-chrome --nogulp```
 
-   You should now see exactly why you are getting the blank screen (assuming it's a "modulerr")
+   You should now see exactly why you are getting the blank screen (assuming it's a "modulerr"). In most cases, it's a matter of having forgot to add a 'script' tag for one or more Javascript libraries in ```index-template.html```.
 
 5) Revert steps 1 and 3
 
