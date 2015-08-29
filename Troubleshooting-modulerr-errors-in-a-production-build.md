@@ -18,7 +18,7 @@ To debug and fix this error, you can follow these steps:
 
 2) Modify ```src/lib/ionic/js/ionic.bundle.js``` as explained here: http://www.chrisgmyr.com/2014/08/debugging-uncaught-error-injectormodulerr-in-angularjs/
 
-3) In ionic.project, change ```documentRoot``` from ```src``` to ```www```
+3) In your ```ionic.project``` file, change ```documentRoot``` from ```src``` to ```www```
 
 4) Execute:
 
