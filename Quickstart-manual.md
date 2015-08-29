@@ -30,9 +30,7 @@ To debug and fix this error, you can follow these steps:
 
 1) In index-template.html change ```ionicbundle``` from ```ionic.bundle.min.js``` to ```ionic.bundle.js```  
 
-2) Modify ```src/lib/ionic/js/ionic.bundle.js``` as explained here:
-
-    http://www.chrisgmyr.com/2014/08/debugging-uncaught-error-injectormodulerr-in-angularjs/
+2) Modify ```src/lib/ionic/js/ionic.bundle.js``` as explained here: http://www.chrisgmyr.com/2014/08/debugging-uncaught-error-injectormodulerr-in-angularjs/
 
 3) In ionic.project, change ```documentRoot``` from ```src``` to ```www```
 
