@@ -7,6 +7,7 @@ For background information about the project, read my
 blog post</a>.
 
 * [[Release notes]]
+* [[Quickstart manual]]
 * [[Tips and troubleshooting]]
 * [[Common recipes]]
 * [[E2E Testing]]
