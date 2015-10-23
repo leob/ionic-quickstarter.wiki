@@ -6,7 +6,8 @@ For background information about the project, read my
 <a href="http://codepen.io/leob6/blog/ionic-quickstarter-a-starter-app-to-kickstart-your-app-development" target="_blank">
 blog post</a>.
 
-* [[Quickstart manual]]
+* [[Release notes]]
+* [[Tips and troubleshooting]]
 * [[Common recipes]]
 * [[E2E Testing]]
 * [[List of features]]
