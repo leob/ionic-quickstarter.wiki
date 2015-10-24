@@ -5,16 +5,16 @@ This is a list of "releases" (tagged by date, I'm not using formal version numbe
 * Added image manipulation functionality (Cordova Camera, image cropping)
 * Improvements in form handling and SASS styling, bug fixes, more utility functions, improved docs
 
-### Release [2015-08-31]
+#### Release [2015-08-31]
 
 * Added a Firebase implementation of the user/authentication service
 
-### Release [2015-08-07]
+#### Release [2015-08-07]
 
 * Improved the gulp build system: addition of gulp-inject, and so on
 * Complete overhaul of the directory structure and file naming conventions: modular structure and file naming convention inspired by John Papa's style guide
 
-### Release [2015-08-02]
+#### Release [2015-08-02]
 
 * Initial version: gulp build system, auth with Parse.com or 'mock'
 
