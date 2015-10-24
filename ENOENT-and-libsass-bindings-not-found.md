@@ -6,13 +6,11 @@ In this happens, I would advise you to run "ionic serve" with the arguments '-l'
 
 ```ionic serve -l -c```
 
-In some cases, the addition of "-l" in itself seems to be already enough to fix the problem (not sure about this).
+In some cases, the addition of "-l" in itself seems to be already enough to fix the problem (not sure about this, but the point seems to be that "-l" causes the default ```gulp``` process to run twice, which in some cases seems to do the trick).
 
 However if the problem remains, then look at the messages in your console (terminal) window, which were enabled through the "-c" argument. Normally you should see an error message/stacktrace in the terminal/console which should tell you what is going wrong.
 
 Very often, the error that people see will be the following:
-
-Typically they see this error:
 
 ```libsass bindings not found. Try reinstalling node-sass?```
 
