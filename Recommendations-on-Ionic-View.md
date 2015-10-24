@@ -1,4 +1,4 @@
-Some advice for people who are using or want to use the Ionic View app (with "ionic upload") to test their app.
+Some advice for people who are using or want to use the Ionic View app (with "ionic upload") to test their app:
 
 This is mainly my opinion, based on my experience so far, but as it stands I would not recommend using Ionic View except in some special cases.
 
