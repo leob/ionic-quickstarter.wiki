@@ -4,8 +4,8 @@ This is a list of "releases" (tagged by date, I'm not using formal version numbe
 #### Release [TBD]
 
 * Fix issue https://github.com/leob/ionic-quickstarter/issues/25 (Firebase auth)
-* Fix issue https://github.com/leob/ionic-quickstarter/issues/26 (User inject via route resolve)
-* Fix issue https://github.com/leob/ionic-quickstarter/issues/27 (add new Web Client and Ionic Deploy)
+* Fix issue https://github.com/leob/ionic-quickstarter/issues/26 (User inject/route resolve)
+* Fix issue https://github.com/leob/ionic-quickstarter/issues/27 (new Web Client and Ionic Deploy)
 
 #### Release [2015-10-23]
 
