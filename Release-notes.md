@@ -1,6 +1,6 @@
 This is a list of "releases" (tagged by date, I'm not using formal version numbering), in reverse chronological order.
 
-### Release [2015-10-23]
+#### Release [2015-10-23]
 
 * Added image manipulation functionality (Cordova Camera, image cropping)
 * Improvements in form handling and SASS styling, bug fixes, more utility functions, improved docs
