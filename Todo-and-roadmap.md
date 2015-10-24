@@ -19,3 +19,9 @@ App development can still be faster if we can easily plugin in ready-made compon
 A framework like Rails has done some good work in this area by providing gems (pluggable components) and generators. Going forward I'd like to try out some ideas along these lines.
 
 (yes, I know about Yeoman generators, maybe I should follow that track ... on the other hand could I keep the solution in the 'Ionic' and 'gulp' corner? so as not to throw too many technologies into the mix ...)
+
+NOTE: there is an effort by the official AngularJS team called "Angular-CLI":
+
+https://github.com/angular/angular-cli
+
+This project has largely the same goals as what I described above: have a CLI to add/remove components and so on. However it works only with Angular 2, not with Angular 1.x.
