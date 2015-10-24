@@ -10,7 +10,6 @@ blog post</a>.
 * [[Tips and troubleshooting]]
 * [[Common recipes]]
 * [[E2E Testing]]
-* [[List of features]]
 * [[Naming conventions]]
 * [[Todo and roadmap]]
 * [[Contributing]]
