@@ -4,7 +4,7 @@ Some people using the quickstarter project have reported that, after setting up 
 
 In this happens, I would advise you to run "ionic serve" with the arguments '-l' and '-c', so:
 
-ionic serve -l -c
+```ionic serve -l -c```
 
 In some cases, the addition of "-l" in itself seems to be already enough to fix the problem (not sure about this).
 
