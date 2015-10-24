@@ -7,6 +7,10 @@ This is a list of "releases" (tagged by date, I'm not using formal version numbe
 * Fix issue https://github.com/leob/ionic-quickstarter/issues/26 (User inject/route resolve)
 * Fix issue https://github.com/leob/ionic-quickstarter/issues/27 (new Web Client and Ionic Deploy)
 
+#### Release [2015-10-24]
+
+* Fixed the ENOENT / "libsass" issue for people with newer nodejs versions (e.g. nodejs v.4)
+
 #### Release [2015-10-23]
 
 * Added image manipulation functionality (Cordova Camera, image cropping)
