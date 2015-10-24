@@ -9,6 +9,10 @@ This is a list of "releases" (tagged by date, I'm not using formal version numbe
 
 * Added a Firebase implementation of the user/authentication service
 
+#### Release [2015-08-26]
+
+* Added end-to-end testing facilities (based on Protractor). Contribution from https://github.com/tjaffri - huge thanks!
+
 #### Release [2015-08-07]
 
 * Improved the gulp build system: addition of gulp-inject, and so on
