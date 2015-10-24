@@ -20,4 +20,6 @@ http://forum.ionicframework.com/t/error-running-gulp-sass/32311/9 http://forum.i
 
 You may want to try the "npm update" solution from the second post (I didn't try this, don't know how reliable it is), or you may want to downgrade nodejs to a lower version, as per the first post (this is the one I am more confident in).
 
-Quick tip: if you wish you can use a tool such as nvm to install and run multiple nodejs versions on your system, selecting the desired nodejs version for each task. So you can keep the newest cutting edge nodejs versions installed for whatever purpose, while for Ionic development you fall back to for instance v.0.12.x.
+Quick tip:
+
+If you wish you can use a tool such as ```nvm``` (Nodejs Version Manager) to install and run multiple nodejs versions on your system, selecting the desired nodejs version for each task. So you can keep the newest cutting edge nodejs versions installed for whatever purpose, while for Ionic development you fall back to for instance v.0.12.x.
