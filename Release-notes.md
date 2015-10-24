@@ -1,5 +1,12 @@
 This is a list of "releases" (tagged by date, I'm not using formal version numbering), in reverse chronological order.
 
+
+#### Release [TBD]
+
+* Fix issue https://github.com/leob/ionic-quickstarter/issues/25 (Firebase auth)
+* Fix issue https://github.com/leob/ionic-quickstarter/issues/26 (User inject via route resolve)
+* Fix issue https://github.com/leob/ionic-quickstarter/issues/27 (add new Web Client and Ionic Deploy)
+
 #### Release [2015-10-23]
 
 * Added image manipulation functionality (Cordova Camera, image cropping)
