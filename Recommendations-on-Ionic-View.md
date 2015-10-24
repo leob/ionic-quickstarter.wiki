@@ -2,9 +2,9 @@ Some advice for people who are using or want to use the Ionic View app (with "io
 
 This is mainly my opinion, based on my experience so far, but as it stands I would not recommend using Ionic View except in some special cases.
 
-An app that I developed recently was unbearably slow and very unreliable on a 2 year old Android tablet when testing it with Ionic View. Not just slow and unresponsive, but also unreliable. When I tested the same app by installing an APK, it was responsive and worked fine.
+An app that I developed recently was unbearably slow and very unreliable on a 2 year old Android tablet when tested with Ionic View. Not just slow and unresponsive, but also unreliable. When testing the same app by installing an APK, it was responsive and worked fine.
 
-My client who tested the app but then on the newest hardware (Samsung Galaxy S5) reported that the app worked but was VERY slow, on his cutting-edge hardware. Then when he switched to installing an APK he reported that the app was now really fast.
+My client who tested the same app but then on the newest hardware (Samsung Galaxy S5) reported that the app worked but was VERY slow, on his cutting-edge hardware. Then when he switched to installing an APK he reported that the app was now really fast.
 
 Didn't quantify it but it sounded like a factor of 5 to 10 faster.
 
