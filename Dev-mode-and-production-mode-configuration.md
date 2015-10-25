@@ -10,6 +10,8 @@ If you want to run in production mode but do NOT want to use Parse.com but anoth
 
 * modify the code of https://github.com/leob/ionic-quickstarter/blob/master/src/js/app/user/services/user.service.js to make it use the implementation that you want (for instance the Firebase or the 'mock' implementation)
 
+The second way is in fact the recommended way because the ```devMode``` and ```testMode``` flags have other side effects apart from switching service implementations (for instance, ```devMode = true``` switches AngularJS to "debug" mode - this is good for development but you do not want this in a live production app, because it makes your app inefficient).
+
 **Note:** from the previous discussion it will be clear that running on a device, or in a browser ('ionic serve') is in fact completely independent from whether you use 'mock' implementations or Parse.com or Firebase implementations of a service.
 
 So, if you want you can run in 'development' mode (```ionic serve```) but use Parse.com or Firebase for your login/authentication (or for other backend services). In many cases, this is what you want - for initial prototyping the 'mock' implementation may be fine but for serious development you will want to switch to a 'real' backend.
