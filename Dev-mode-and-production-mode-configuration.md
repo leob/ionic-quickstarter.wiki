@@ -6,4 +6,4 @@ If you want to run in production mode but do NOT want to use Parse.com but anoth
 
 * modify the values in config-prod.json: if you set devMode = true then the "mock" user service implementation will be used
 
-*modify the code of https://github.com/leob/ionic-quickstarter/blob/master/src/js/app/user/services/user.service.js to make it use the implementation that you want (for instance the Firebase or the 'mock' implementation)
+* modify the code of https://github.com/leob/ionic-quickstarter/blob/master/src/js/app/user/services/user.service.js to make it use the implementation that you want (for instance the Firebase or the 'mock' implementation)
