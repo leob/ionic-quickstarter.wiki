@@ -12,7 +12,8 @@ To configure a backend provider e.g. Parse.com or Firebase, edit the appropriate
       "javascriptKey": "javascriptKey"
     },
     "FirebaseConfiguration": {
-      "url": "https://your-firebase-app.firebaseio.com"
+      "url": "https://your-firebase-app.firebaseio.com",
+      "debug": false
     },
     "ionicIO": {
       "appId": "appId",
@@ -41,5 +42,7 @@ To set up Parse, replace the dummy values "applicationId" and "javascriptKey" wi
 ```
 
 Same story for Firebase: replace ```"https://your-firebase-app.firebaseio.com"``` with your real Firebase URL.
+
+Firebase also has a "debug" option. Be aware that setting this ```debug``` option to ```true``` will generate A LOT of logging. You should only switch it on to debug/troubleshoot Firebase issues which you can't solve otherwise.  
 
 To make your app use the Parse or Firebase implementation of the service (UserService), follow the guidelines from: https://github.com/leob/ionic-quickstarter/wiki/Dev-mode-and-production-mode-configuration
