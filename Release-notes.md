@@ -9,6 +9,7 @@ This is a list of "releases" (tagged by date, I'm not using formal version numbe
 
 * Fix issue https://github.com/leob/ionic-quickstarter/issues/26 (User inject/route resolve)
 * Fix issue https://github.com/leob/ionic-quickstarter/issues/27 (new Web Client and Ionic Deploy)
+* Added a debug option to the FirebaseConfiguration section (```config-base.json``` file) to make it easier to debug/troubleshoot Firebase issues
 
 #### Release [2015-10-24]
 
