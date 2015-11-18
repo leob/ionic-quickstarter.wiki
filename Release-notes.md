@@ -5,7 +5,7 @@ This is a list of "releases" (tagged by date, I'm not using formal version numbe
 
 * TO BE DONE: Fix issue https://github.com/leob/ionic-quickstarter/issues/25 (Firebase auth)
 
-Release [2015-11-18]
+#### Release [2015-11-18]
 
 Image crop dialog now displays the crop area and the result side by side. Contribution from https://github.com/gilhanan - huge thanks!
 
