@@ -3,7 +3,7 @@ This is a list of "releases" (tagged by date, I'm not using formal version numbe
 
 #### Release [TBD]
 
-* TO BE DONE: Fix issue https://github.com/leob/ionic-quickstarter/issues/25 (Firebase auth)
+TO BE DONE: Fix issue https://github.com/leob/ionic-quickstarter/issues/25 (Firebase auth)
 
 #### Release [2015-11-18]
 
