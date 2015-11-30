@@ -7,6 +7,10 @@ TO BE DONE:
 
 * Fix issue https://github.com/leob/ionic-quickstarter/issues/25 (Firebase auth)
 
+#### Release [2015-11-30]
+
+* Place the generated scripts (template cache) right before the closing BODY tag which provides a solution for some DOM dependent use cases. See: https://github.com/leob/ionic-quickstarter/pull/29. Contribution from https://github.com/gilhanan - huge thanks!
+
 #### Release [2015-11-18]
 
 * Image crop dialog now displays the crop area and the result side by side. Contribution from https://github.com/gilhanan - huge thanks!
@@ -42,4 +46,3 @@ TO BE DONE:
 #### Release [2015-08-02]
 
 * Initial version: gulp build system, auth with Parse.com or 'mock'
-
