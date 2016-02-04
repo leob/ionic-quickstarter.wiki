@@ -7,7 +7,7 @@ TO BE DONE:
 
 * Fix issue https://github.com/leob/ionic-quickstarter/issues/25 (Firebase auth)
 
-#### Release [2015-11-30]
+#### Release [2016-02-04]
 
 * Upgraded the app to Ionic 1.2.4; at a later stage we will start utilizing some Ionic 1.2.x specific features such as the new "ion-input" and "ion-slides" directives.
 
