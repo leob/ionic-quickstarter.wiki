@@ -9,6 +9,12 @@ TO BE DONE:
 
 #### Release [2015-11-30]
 
+* Upgraded the app to Ionic 1.2.4; at a later stage we will start utilizing some Ionic 1.2.x specific features such as the new "ion-input" and "ion-slides" directives.
+
+* Removed the Parse.com login/auth implementation in the light of Facebook's decision to shut down Parse.com in 2017.
+
+#### Release [2015-11-30]
+
 * Place the script tags right before the closing BODY tag which provides a solution for some DOM dependent use cases. See: https://github.com/leob/ionic-quickstarter/pull/29. Contribution from https://github.com/gilhanan - huge thanks!
 
 #### Release [2015-11-18]
