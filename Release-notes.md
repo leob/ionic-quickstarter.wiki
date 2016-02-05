@@ -13,6 +13,8 @@ TO BE DONE:
 
 * Removed the Parse.com login/auth implementation in the light of Facebook's decision to shut down Parse.com in 2017.
 
+* Upgraded Protractor from version 2 to version 3; note: this requires version 4 of nodejs (e.g. v4.2.6).
+
 #### Release [2015-11-30]
 
 * Place the script tags right before the closing BODY tag which provides a solution for some DOM dependent use cases. See: https://github.com/leob/ionic-quickstarter/pull/29. Contribution from https://github.com/gilhanan - huge thanks!
