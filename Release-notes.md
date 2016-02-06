@@ -1,11 +1,11 @@
 This is a list of "releases" (tagged by date, I'm not using formal version numbering), in reverse chronological order.
 
 
-#### Release [TBD]
+#### Release [2016-02-06]
 
-TO BE DONE:
+* Fixed issue https://github.com/leob/ionic-quickstarter/issues/25 (Firebase auth).
 
-* Fix issue https://github.com/leob/ionic-quickstarter/issues/25 (Firebase auth)
+The signup process now consists of two stages, "signup" and "change password". This process has been implemented with a "mock" implementation and a Firebase implementation. The "user profile" screen has also been brought inline with this and made fully functional.
 
 #### Release [2016-02-04]
 
