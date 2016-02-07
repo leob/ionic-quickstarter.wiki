@@ -1,5 +1,8 @@
 This is a list of "releases" (tagged by date, I'm not using formal version numbering), in reverse chronological order.
 
+#### Release [2016-02-07]
+
+* Logging service improved and extended with a remote logging option using the Logentries service (https://logentries.com/).
 
 #### Release [2016-02-06]
 
