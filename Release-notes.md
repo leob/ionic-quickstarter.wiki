@@ -2,7 +2,7 @@ This is a list of "releases" (tagged by date, I'm not using formal version numbe
 
 #### Release [2016-02-13]
 
-* Implemented login/auth with Twitter (through Firebase's Twitter Oauth provider) - first phase, largely completed.
+* Implemented login/auth with Twitter (through Firebase's Twitter Oauth provider).
 
 #### Release [2016-02-07]
 
