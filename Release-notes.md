@@ -1,5 +1,9 @@
 This is a list of "releases" (tagged by date, I'm not using formal version numbering), in reverse chronological order.
 
+#### Release [2016-02-25]
+
+* Code refactoring/improvements of the e2e (Protractor) tests, and a unit test bugfix (thanks @argyleink for reporting the issue). TO DO: document setup/config for Firebase and Protractor on the Wiki.
+
 #### Release [2016-02-13]
 
 * Implemented login/auth with Twitter (through Firebase's Twitter Oauth provider).
