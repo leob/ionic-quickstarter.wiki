@@ -3,6 +3,12 @@ The ```ionic-quickstarter``` project contains two types of tests:
 * Unit tests implemented using Karma and Jasmine. The unit tests are in the ```test/unit``` folder.
 * End-to-end (e2e) tests implemented using Protractor. The e2e tests are in the ```test/e2e``` folder.
 
+Unit tests should mainly test the logic of individual files/modules, and should run fast.
+
+This is achieved by running with 'mock' implementations rather than 'production' implementations of services, for instance: using the "UserServiceMockImpl" implementation rather than the "UserServiceFirebaseImpl" implementation of the "UserService" service.
+
+Protractor (e2e) tests run against the "real" app, emulating an end user interacting with the app through a browser. The app would be using 'mock' services (by default, if the app is running in 'dev' mode), or 'production' services (if the app is running in 'production' mode).
+
 For both types of tests (unit and e2e) we created only a very limited number of tests. These represent in no way a complete test suite for the app, the goal is just to show how to set up the tooling (Protractor, Karma etc) and to demonstrate some best practices for structuring test code.
 
 ## Unit Testing
@@ -42,14 +48,39 @@ The tests use Google Chrome by default. You can change what browser you use in t
 Finally, you don't need to install Protractor globally. The provided Protractor configuration will install a local copy of Protractor, along with any necessary web driver plugins.
 
 ### Running tests
-To run the e2e tests, you need a running instance of your app. By default, the e2e tests currently run against a locally hosted instance of your app i.e. at http://localhost:8100. This can be changed in the protractor.conf.js file.
+To run the e2e tests, you need a running instance of your app.
 
-A typical workflow to run the e2e tests would be to first run the app by calling:
+By default, the e2e tests currently run against a locally hosted instance of your app i.e. at http://localhost:8100. This can be changed in the protractor.conf.js file, or (more flexibly) by changing the ```--baseUrl``` command line argument of Protractor (see section below, "Alternative ways of executing Protractor tests").
+
+The test workflow now consists of two steps:
+
+* Starting the app
+* Running Protractor
+
+These steps are explained below.
+
+#### Starting the app
+
+Start the app by calling:
 ```
 ionic serve
 ```
 
 or variants thereof (for instance, ```ionic serve -c --browser google-chrome```).
+
+By default, this runs the app in 'dev' mode, with "mock" implementations of the services.
+
+For e2e testing it will in many cases be desirable to run with the "real" production implementation of the services (e.g. the "UserServiceFirebaseImpl" implementation of the UserService), so that we are testing against the app's realistic production behavior.
+
+To configure the app (when started through ```ionic serve```) to use production services, follow the instructions on these pages:
+
+https://github.com/leob/ionic-quickstarter/wiki/Dev-mode-and-production-mode-configuration
+
+https://github.com/leob/ionic-quickstarter/wiki/Firebase-configuration
+
+https://github.com/leob/ionic-quickstarter/wiki/Setting-up-Twitter-authentication-with-Firebase
+
+#### Running Protractor
 
 Next, you might want to create a new shell instance (since ionic serve will take over the first shell that you used to serve your app). From the second shell, call:
 
@@ -57,11 +88,69 @@ Next, you might want to create a new shell instance (since ionic serve will take
 npm run protractor
 ```
 
-Protractor will run all the tests as referenced in protractor.conf.js and will print the results to the console. You will see the browser launch (chrome by default), and all your test scenarios played out just like a user would by interacting with the browser.
+Alternatively, run the shell script ```run_protractor.sh``` located in the ```bin``` directory which (by default) executes ```npm run protractor```:
 
-#### Alternative ways of executing Protractor tests ####
+```
+bin\run_protractor.sh
+```
 
+Protractor will then run all the tests as referenced in protractor.conf.js and will print the results to the console. You will see the browser launch (chrome by default), and all your test scenarios played out just like a user would by interacting with the browser.
 
+#### Alternative ways to run Protractor
+
+The above command (```npm run protractor```) is one of the two ways to run Protractor tests.
+
+There is another, faster way to run them which is to use the ```directConnect = true``` option in ```protractor.conf.js```, together with the ```node_modules/protractor/bin/protractor``` command instead of the ```npm run protractor``` command.
+
+This way of running Protractor (with ```directConnect = true```) is faster than ```npm run protractor``` for two reasons:
+
+* ```npm run protractor``` (with ```directConnect = false```) starts up slower because it checks for updated versions of Protractor and Selenium EVERY time you run the command; this takes quite a lot of time, making startup a lot slower.
+
+* ```node_modules/protractor/bin/protractor``` (with ```directConnect = true```) bypasses a large part of the Selenium infrastructure (the 'Selenium stand-alone server' and the 'Webdriver JSON wire protocol'), instead it has the Chrome Driver connect directly to the browser (Chrome).
+
+To use this alternative faster way, follow these steps:
+
+* Edit the ```protractor.conf.js``` file, search for ```directConnect: false``` and change it to ```directConnect: true```.
+
+* Edit the shell script ```run_protractor.sh``` located in the ```bin``` directory, comment out the line starting with ```npm run protractor```, and uncomment the line starting with ```node_modules/protractor/bin/protractor```.
+
+If you now run Protractor by entering the command ```bin\run_protractor.sh``` you will see that at least the startup of Protractor is way faster.
+
+#### Optional parameters when running Protractor
+
+If you look at the ```bin\run_protractor.sh``` script, you will see that you can pass a number of command line arguments when running Protractor (this applies equally to both ways of running Protractor: ```npm run protractor``` and ```node_modules/protractor/bin/protractor```).
+
+The parameters are: PORT, USER, and PASSWORD.
+
+If you don't pass any parameters to the ```bin\run_protractor.sh``` script, the following default values will be used:
+
+* PORT: 8100
+* USER: tester@test.com
+* PASSWORD: password
+
+These default values will normally be what you want when running the app in 'dev' mode with "mock" services.
+
+If you want to override these values then call the script with additional arguments, for instance:
+
+```
+bin\run_protractor.sh 8101 admin@test.com otherpassword
+```
+
+This would be useful if the app runs on another port (8101 in this example) and needs another user and/or password to log in.
+
+#### Protractor configuration: Jasmine reporters 'jasmine-spec-reporter' and 'protractor-fail-fast'
+
+The ```protractor.conf.js``` file shipped with the ionic-quickstarter project configures two so-called Jasmine reporters:
+
+* ```jasmine-spec-reporter```: this produces a more readable and better looking test output (with color coding) in the console than the "default" reporter (which produces test output that looks rather awful).
+
+* ```protractor-fail-fast```: this "reporter" causes Protractor to stop running any further tests whenever a test fails; the default (when not using ```protractor-fail-fast```) is that Protractor runs ALL tests, even when a test fails - this is often undesirable because you may want to fix the failing test immediately first and may not be interested in the rest of the tests.
+
+In case you do not want the "fail fast" behavior, comment out the following 3 lines in the ```protractor.conf.js``` file:
+
+```var failFast = require('protractor-fail-fast');```
+```jasmine.getEnv().addReporter(failFast.init());```
+```failFast.clean();   // cleans up the "fail file"```
 
 ### Test Structure
 
