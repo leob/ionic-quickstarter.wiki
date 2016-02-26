@@ -1,11 +1,29 @@
 The ```ionic-quickstarter``` project contains two types of tests:
 
-* Unit tests implemented using Karma and Jasmine. The unit tests are in the test/unit folder.
-* End-to-end (e2e) tests implemented using Protractor. The e2e tests are in the test/e2e folder.
+* Unit tests implemented using Karma and Jasmine. The unit tests are in the ```test/unit``` folder.
+* End-to-end (e2e) tests implemented using Protractor. The e2e tests are in the ```test/e2e``` folder.
 
-For both types of tests (unit and e2e) we created only a very limited number of tests, these represent in no way a complete test suite for the app. The goal is just to show how to set up the tooling (Protractor, Karma etc) and to demonstrate some best practices for structuring the test code.
+For both types of tests (unit and e2e) we created only a very limited number of tests. These represent in no way a complete test suite for the app, the goal is just to show how to set up the tooling (Protractor, Karma etc) and to demonstrate some best practices for structuring test code.
 
 ## Unit Testing
+
+Unit tests are under the ```test/unit``` folder. They are organized by AngularJS module, so there is a separate subdirectory per module. For instance, there is a ```config``` subdirectory containing the tests for the ```app.config``` module, and a ```mainPage``` subdirectory containing the tests for the ```app.mainPage``` module.
+
+To run the unit tests, simply execute the following command from the project's main directory:
+
+```
+gulp test
+```
+
+This will start the Karma test runner and open a browser window (using Google Chrome by default).
+
+Don't close the browser, if you do you stop the test runner (Karma). By default, Karma will keep running in the background, monitoring continuously for changed files under the ```test/unit``` folder and automatically re-executing the changed tests.
+
+### Configuration of the Karma test runner
+
+Karma is configure through a ```karma.conf.js``` file in the project's base directory.
+
+If you look at the ```karma.conf.js``` file supplied with the ```ionic-quickstarter``` project you can see how this works. For instance, you specify which app files to load for testing through the ```files``` array in the config file.
 
 ## End to End (E2E) Testing
 The project is set up for basic end to end (E2E) testing via Protractor. You can read more about Protractor [here](http://angular.github.io/protractor/#/tutorial).
@@ -41,9 +59,15 @@ Protractor will run all the tests as referenced in protractor.conf.js and will p
 
 ### Test Structure
 
-The e2e tests are in the test/e2e folder. The recommended approach to write e2e tests is to organize them by user scenario, rather than modules in your code. The e2e tests should emulate user behavior for your most critical scenarios.
+The e2e tests are in the ```test/e2e``` folder. The recommended approach to write e2e tests is to organize them by user scenario, rather than modules in your code. The e2e tests should emulate user behavior for your most critical scenarios.
 
-Under the test/e2e folder, .
+Under the ```test/e2e``` folder, there are 3 subfolders:
+
+* ```specs```: these are the actual Protractor tests ("specs")
+* ```pages```: these are "Page Objects" according to the "Page Object Pattern" (for an explanation see https://www.thoughtworks.com/insights/blog/using-page-objects-overcome-protractors-shortcomings and http://moduscreate.com/protractor-and-page-objects/)
+* ```common```: these are reusable utility/library modules to simplify the specs and keep them DRY (see http://pavelbogomolenko.github.io/dry-principles-with-protractor.html)
+
+Using "Page Objects" and "Shared modules" are examples of best practices that help to simplify the actual specs and promote code reuse (avoiding copy-and-paste).
 
 ## References
 
@@ -62,7 +86,7 @@ Under the test/e2e folder, .
 3. http://gonehybrid.com/how-to-write-automated-tests-for-your-ionic-app-part-3/
 4. https://www.thoughtworks.com/insights/blog/using-page-objects-overcome-protractors-shortcomings
 5. http://moduscreate.com/protractor-and-page-objects/
-6 http://engineering.wingify.com/posts/angularapp-e2e-testing-with-protractor/
+6. http://engineering.wingify.com/posts/angularapp-e2e-testing-with-protractor/
 7. http://stackoverflow.com/questions/31662828/how-to-access-chromedriver-logs-for-protractor-test/31662935
 8. https://spin.atomicobject.com/2014/12/17/asynchronous-testing-protractor-angular/
 9. http://pavelbogomolenko.github.io/dry-principles-with-protractor.html
