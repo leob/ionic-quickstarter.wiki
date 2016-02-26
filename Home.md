@@ -9,6 +9,6 @@ blog post</a>.
 * [[Release notes]]
 * [[Tips and troubleshooting]]
 * [[Common recipes]]
-* [[E2E Testing]]
+* [[Unit testing and E2E Testing]]
 * [[Todo and roadmap]]
 * [[Contributing]]
