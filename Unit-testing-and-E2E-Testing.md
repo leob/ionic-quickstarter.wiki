@@ -146,11 +146,17 @@ The ```protractor.conf.js``` file shipped with the ionic-quickstarter project co
 
 * ```protractor-fail-fast```: this "reporter" causes Protractor to stop running any further tests whenever a test fails; the default (when not using ```protractor-fail-fast```) is that Protractor runs ALL tests, even when a test fails - this is often undesirable because you may want to fix the failing test immediately first and may not be interested in the rest of the tests.
 
-In case you do not want the "fail fast" behavior, comment out the following 3 lines in the ```protractor.conf.js``` file:
+In case you do not want the "fail fast" behavior, locate the following 3 lines in the ```protractor.conf.js``` file and comment them out:
 
 ```
 var failFast = require('protractor-fail-fast');
+```
+
+```
 jasmine.getEnv().addReporter(failFast.init());
+```
+
+```
 failFast.clean();   // cleans up the "fail file"
 ```
 
