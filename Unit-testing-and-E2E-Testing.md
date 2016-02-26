@@ -1,5 +1,3 @@
-# Unit Testing
-
 The ```ionic-quickstarter``` project contains two types of tests:
 
 * Unit tests implemented using Karma and Jasmine. The unit tests are in the test/unit folder.
