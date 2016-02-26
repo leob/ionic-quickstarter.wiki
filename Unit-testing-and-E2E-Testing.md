@@ -5,12 +5,12 @@ The ```ionic-quickstarter``` project contains two types of tests:
 
 For both types of tests (unit and e2e) we created only a very limited number of tests, these represent in no way a complete test suite for the app. The goal is just to show how to set up the tooling (Protractor, Karma etc) and to demonstrate some best practices for structuring the test code.
 
-# Unit Testing
+## Unit Testing
 
-# End to End (E2E) Testing
+## End to End (E2E) Testing
 The project is set up for basic end to end (E2E) testing via Protractor. You can read more about Protractor [here](http://angular.github.io/protractor/#/tutorial).
 
-## Machine Setup
+### Machine Setup
 Make sure your machine has python installed. Type python in the command line you use for building, and if it is not found, please install python from python.org.
 
 > Note that you may also need to add python to your path, especially if you are installing on Windows and running from PowerShell.
@@ -23,7 +23,7 @@ The tests use Google Chrome by default. You can change what browser you use in t
 
 Finally, you don't need to install Protractor globally. The provided Protractor configuration will install a local copy of Protractor, along with any necessary web driver plugins.
 
-## Running tests
+### Running tests
 To run the e2e tests, you need a running instance of your app. By default, the e2e tests currently run against a locally hosted instance of your app i.e. at http://localhost:8100. This can be changed in the protractor.conf.js file.
 
 A typical workflow to run the e2e tests would be to first run the app by calling:
@@ -39,11 +39,13 @@ npm run protractor
 
 Protractor will run all the tests as referenced in protractor.conf.js and will print the results to the console. You will see the browser launch (chrome by default), and all your test scenarios played out just like a user would by interacting with the browser.
 
-## Test Structure
+### Test Structure
 
 The e2e tests are in the test/e2e folder. The recommended approach to write e2e tests is to organize them by user scenario, rather than modules in your code. The e2e tests should emulate user behavior for your most critical scenarios.
 
-# References
+Under the test/e2e folder, .
+
+## References
 
 ### Unit Testing
 
