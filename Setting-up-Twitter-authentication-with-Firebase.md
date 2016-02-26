@@ -23,9 +23,9 @@ https://www.firebase.com/docs/web/guide/login/twitter.html
 
 When you've followed these steps correctly, you should then be able to log in with Twitter by clicking on the "Login with Twitter" button in the login or signup screen of the quickstarter app.
 
-## Forcing re-authentication with the "TwitterReauthentication hack"
+## The "TwitterReauthentication" hack
 
-### The issue
+### The issue: forcing Twitter logout/re-authentication
 
 http://stackoverflow.com/questions/34967563/reauthenticate-as-different-user-after-logout-using-ionic-and-firebase
 
