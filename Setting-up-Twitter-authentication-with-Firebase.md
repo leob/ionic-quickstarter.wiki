@@ -5,6 +5,8 @@ When setting up the quickstarter app with Firebase as the backend, you will have
 
 This is why, when running with Firebase, you will see two buttons in the login screen ("Login" and "Login with Twitter") and in the signup screen ("Signup" and "Login with Twitter").
 
+(to see how this works, look at the code: src/js/app/auth/login/login.html, src/js/app/auth/login/login.ctrl.js, src/js/app/auth/signup/signup.html and src/js/app/auth/signup/signup.ctrl.js)
+
 To set up the app for Twitter authentication, follow the steps outlined below. If you want some background on how this works, here is a good blog article (the article explains how to use the Github authentication provider with Firebase and Ionic, but exactly the same principles apply to using the Twitter authentication provider):
 
 http://blog.ionic.io/adding-social-login-with-firebase/
@@ -37,3 +39,24 @@ http://stackoverflow.com/questions/1960957/twitter-api-logout
 
 http://stackoverflow.com/questions/1960957/twitter-api-logout/1972194#1972194
 
+To configure a backend provider e.g. Firebase, edit the appropriate values in the ```config-base.json``` file (under ```src/js/config```). The ```config-base.json``` file looks like this:
+
+```
+{
+  "name": "app.config",
+  "constants": {
+    "APP": {
+      "routerDefaultState": "app.auth.main.dash"
+    },
+    "FirebaseConfiguration": {
+      "url": "https://your-firebase-app.firebaseio.com",
+      "debug": false
+    },
+    "TwitterReauthentication": {
+      "useReauthenticationHack": "false",
+      "consumerKey": "TWITTER_CONSUMER_KEY",
+      "consumerSecretKey": "TWITTER_CONSUMER_SECRET"
+    }
+  }
+}
+```
