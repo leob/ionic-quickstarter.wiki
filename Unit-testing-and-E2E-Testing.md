@@ -49,6 +49,8 @@ A typical workflow to run the e2e tests would be to first run the app by calling
 ionic serve
 ```
 
+or variants thereof (for instance, ```ionic serve -c --browser google-chrome```).
+
 Next, you might want to create a new shell instance (since ionic serve will take over the first shell that you used to serve your app). From the second shell, call:
 
 ```
@@ -56,6 +58,10 @@ npm run protractor
 ```
 
 Protractor will run all the tests as referenced in protractor.conf.js and will print the results to the console. You will see the browser launch (chrome by default), and all your test scenarios played out just like a user would by interacting with the browser.
+
+#### Alternative ways of executing Protractor tests ####
+
+
 
 ### Test Structure
 
