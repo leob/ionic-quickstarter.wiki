@@ -25,7 +25,7 @@ When you've followed these steps correctly, you should then be able to log in wi
 
 ## The "TwitterReauthentication" hack
 
-### The issue: forcing Twitter logout/re-authentication
+### The issue: the Twitter API misses a 'logout' option
 
 http://stackoverflow.com/questions/34967563/reauthenticate-as-different-user-after-logout-using-ionic-and-firebase
 
@@ -33,7 +33,7 @@ https://groups.google.com/forum/#!topic/firebase-angular/yt8kzTEhLY8
 
 http://stackoverflow.com/questions/1960957/twitter-api-logout
 
-### The solution
+### The solution: forcing Twitter re-authentication
 
 http://stackoverflow.com/questions/1960957/twitter-api-logout/1972194#1972194
 
