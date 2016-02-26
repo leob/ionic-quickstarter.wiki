@@ -1,8 +1,16 @@
+# Unit Testing
+
+The ```ionic-quickstarter``` project contains two types of tests:
+
+* Unit tests implemented using Karma and Jasmine. The unit tests are in the test/unit folder.
+* End-to-end (e2e) tests implemented using Protractor. The e2e tests are in the test/e2e folder.
+
+For both types of tests (unit and e2e) we created only a very limited number of tests, these represent in no way a complete test suite for the app. The goal is just to show how to set up the tooling (Protractor, Karma etc) and to demonstrate some best practices for structuring the test code.
+
+# Unit Testing
+
 # End to End (E2E) Testing
-
-> Note: This is currently a work in progress at github.com/tjaffri/ionic-quickstarter.
-
-The project is set up for basic end to end (E2E) testing via protractor. You can read more about protractor [here](http://angular.github.io/protractor/#/tutorial).
+The project is set up for basic end to end (E2E) testing via Protractor. You can read more about Protractor [here](http://angular.github.io/protractor/#/tutorial).
 
 ## Machine Setup
 Make sure your machine has python installed. Type python in the command line you use for building, and if it is not found, please install python from python.org.
@@ -15,7 +23,7 @@ You will also need the Java Runtime Environment. Web driver will prompt you to i
 
 The tests use Google Chrome by default. You can change what browser you use in the protractor.conf.js file, or just make sure you have the Chrome browser installed on the machine you are using to test.
 
-Finally, you don't need to install protractor globally. The provided protractor configuration will install a local copy of protractor, along with any necessary web driver plugins.
+Finally, you don't need to install Protractor globally. The provided Protractor configuration will install a local copy of Protractor, along with any necessary web driver plugins.
 
 ## Running tests
 To run the e2e tests, you need a running instance of your app. By default, the e2e tests currently run against a locally hosted instance of your app i.e. at http://localhost:8100. This can be changed in the protractor.conf.js file.
@@ -37,7 +45,26 @@ Protractor will run all the tests as referenced in protractor.conf.js and will p
 
 The e2e tests are in the test/e2e folder. The recommended approach to write e2e tests is to organize them by user scenario, rather than modules in your code. The e2e tests should emulate user behavior for your most critical scenarios.
 
+# References
 
-## References
-1. http://learn.ionicframework.com/formulas/Protractor/
-2. http://angular.github.io/protractor/#/tutorial
+### Unit Testing
+
+1. https://docs.angularjs.org/guide/unit-testing
+2. http://gonehybrid.com/how-to-write-automated-tests-for-your-ionic-app-part-1/
+3. http://gonehybrid.com/how-to-write-automated-tests-for-your-ionic-app-part-2/
+4. http://www.sitepoint.com/unit-testing-angularjs-services-controllers-providers/
+5. http://www.syntaxsuccess.com/viewarticle/comprehensive-guide-to-unit-testing-in-angularjs
+
+### Protractor (e2e) testing
+
+1. http://angular.github.io/protractor/#/tutorial
+2. http://learn.ionicframework.com/formulas/Protractor/
+3. http://gonehybrid.com/how-to-write-automated-tests-for-your-ionic-app-part-3/
+4. https://www.thoughtworks.com/insights/blog/using-page-objects-overcome-protractors-shortcomings
+5. http://moduscreate.com/protractor-and-page-objects/
+6 http://engineering.wingify.com/posts/angularapp-e2e-testing-with-protractor/
+7. http://stackoverflow.com/questions/31662828/how-to-access-chromedriver-logs-for-protractor-test/31662935
+8. https://spin.atomicobject.com/2014/12/17/asynchronous-testing-protractor-angular/
+9. http://pavelbogomolenko.github.io/dry-principles-with-protractor.html
+10. http://bridge360blog.com/2015/05/05/improving-protractor-tests-using-shared-functions-and-promises/
+
