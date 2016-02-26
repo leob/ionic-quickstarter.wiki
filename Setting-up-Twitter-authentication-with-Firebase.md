@@ -13,6 +13,10 @@ If you want some background on how this works, here is a good blog article (the 
 
 http://blog.ionic.io/adding-social-login-with-firebase/
 
+***NOTE:***
+
+If the user logs in through Twitter login, the user's Twitter profile image will automatically be used as the profile image, so if you go to the user's profile page (menu option "User Profile" in the app's side menu), you will see that the user's Profile Image is automatically taken from the user's Twitter profile image, and can not be edited.
+
 ## Setting up Firebase
 
 We assume that you've already set up the app to use Firebase as the backend, as described in the following two pages:
