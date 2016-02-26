@@ -11,9 +11,10 @@ To configure a backend provider e.g. Firebase, edit the appropriate values in th
       "url": "https://your-firebase-app.firebaseio.com",
       "debug": false
     },
-    "ionicIO": {
-      "appId": "appId",
-      "apiKey": "apiKey"
+    "TwitterReauthentication": {
+      "useReauthenticationHack": "false",
+      "consumerKey": "TWITTER_CONSUMER_KEY",
+      "consumerSecretKey": "TWITTER_CONSUMER_SECRET"
     }
   }
 }
