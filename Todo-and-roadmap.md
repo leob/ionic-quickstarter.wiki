@@ -24,4 +24,4 @@ NOTE: there is an effort by the official AngularJS team called "Angular-CLI":
 
 https://github.com/angular/angular-cli
 
-This project has largely the same goals as what I described above: have a CLI to add/remove components and so on. However it works only with Angular 2, not with Angular 1.x.
+This project has largely the same goals as what I described above: have a CLI to add/remove components and so on. However it works only with Angular 2, not with Angular 1.x. Again, with Ionic 2 this will not be an issue anymore (Ionic 2 is based on Angular 2).
