@@ -33,7 +33,19 @@ When you've followed these steps correctly, you should then be able to log in wi
 
 ## The "TwitterReauthentication" hack
 
+The previous steps are sufficient to set up the app with Firebase Twitter authentication. This section describes an optional step, the "re-authentication" hack, which you may or may not want to apply, as it has some drawbacks (see below).
+
 ### The issue: the Twitter API misses a 'logout' option
+
+While testing Twitter login, I ran into some behavior that (for me at least) was not really intuitive.
+
+The first time when the user clicks on the "Login with Twitter" button, he/she is redirected to Twitter's login dialog, and needs to enter his/her Twitter handle and password. If the user enters correct credentials, he/she is then redirected back to the app (via Firebase's server), and is now logged in.
+
+When logging out of the app, the Firebase "unauth" method is called. This invalidates the Firebase login session, but NOT the Twitter OAuth session. The app now shows to the user that he/she is logged out.
+
+However, when the user clicks on "Login with Twitter" again, the user is redirected to Twitter but does NOT have to enter his/her Twitter credentials (handle and password) anymore - the user is redirected back automatically and is now again "logged in" into the app, without having to enter anything.
+
+The reason for this is that the Firebase authentication session is invalidated but not the Twitter OAuth session. This behavior is "by design", as explained on the following pages:
 
 http://stackoverflow.com/questions/34967563/reauthenticate-as-different-user-after-logout-using-ionic-and-firebase
 
@@ -41,23 +53,29 @@ https://groups.google.com/forum/#!topic/firebase-angular/yt8kzTEhLY8
 
 http://stackoverflow.com/questions/1960957/twitter-api-logout
 
+While this behavior may be "by design", to me it was not really intuitive or user friendly. What if a user has more than one Twitter account and wants to log out and then log in again with the other Twitter account? This would currently not be possible.
+
 ### The solution: forcing Twitter re-authentication
+
+When searching for a solution, I discovered that there does not exist a "logout" option in the Twitter API. 
+
+However it is possible to simulate a "logout" by trying to authenticate with Twitter using the "force_login" option, and then aborting the authentication operation. This will effectively invalidate Twitter's OAuth session. See this post for a description of the solution:
 
 http://stackoverflow.com/questions/1960957/twitter-api-logout/1972194#1972194
 
-To configure a backend provider e.g. Firebase, edit the appropriate values in the ```config-base.json``` file (under ```src/js/config```). The ```config-base.json``` file looks like this:
+### Configuring Twitter re-authentication
+
+To activate the "re-authentication hack", follow the steps below.
+
+***NOTE:*** the "re-authentication hack" works only on a device (```ionic run``` or ```ionic build```), because it depends on Cordova - it will not work in a browser (```ionic serve```).
+
+***NOTE:*** the "re-authentication hack" will potentially expose you to a security risk because you're embedding your Twitter API key and Twitter API secret in the app's source code. A hacker can, in principle, extract the keys from the app's source code (even when the code is minified).
+
+To activate the  "re-authentication hack", open the ```config-base.json``` file (under ```src/js/config```), and edit the "TwitterReauthentication" section, which looks like this:
 
 ```
 {
-  "name": "app.config",
-  "constants": {
-    "APP": {
-      "routerDefaultState": "app.auth.main.dash"
-    },
-    "FirebaseConfiguration": {
-      "url": "https://your-firebase-app.firebaseio.com",
-      "debug": false
-    },
+................
     "TwitterReauthentication": {
       "useReauthenticationHack": "false",
       "consumerKey": "TWITTER_CONSUMER_KEY",
@@ -66,3 +84,11 @@ To configure a backend provider e.g. Firebase, edit the appropriate values in th
   }
 }
 ```
+
+Edit the values as follows:
+
+* Change ```"useReauthenticationHack": "false"``` to ```"useReauthenticationHack": "true"```
+* Replace TWITTER_CONSUMER_KEY by the same consumer key which you configured in the Firebase dashboard
+* Replace TWITTER_CONSUMER_SECRET by the same consumer secret which you configured in the Firebase dashboard
+
+Test if the 'hack' works by logging out and then logging in with Twitter (on a device, as this does not work in a browser). Repeat this once (or as many times you like) and verify that now you need to re-enter your Twitter credentials.
