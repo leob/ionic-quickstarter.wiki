@@ -148,9 +148,11 @@ The ```protractor.conf.js``` file shipped with the ionic-quickstarter project co
 
 In case you do not want the "fail fast" behavior, comment out the following 3 lines in the ```protractor.conf.js``` file:
 
-```var failFast = require('protractor-fail-fast');```
-```jasmine.getEnv().addReporter(failFast.init());```
-```failFast.clean();   // cleans up the "fail file"```
+```
+var failFast = require('protractor-fail-fast');
+jasmine.getEnv().addReporter(failFast.init());
+failFast.clean();   // cleans up the "fail file"
+```
 
 ### Test Structure
 
