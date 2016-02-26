@@ -2,4 +2,5 @@ This page gives some 'recipes' on how to set up and use stuff especially in 'pro
 
 * [[Dev mode and production mode configuration]]
 * [[Firebase configuration]]
+* [[Setting up Twitter authentication with Firebase]]
 * [[Configuring and using the image functionality]]
