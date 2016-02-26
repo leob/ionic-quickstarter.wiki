@@ -39,3 +39,37 @@ To make your app use the Firebase implementation of the service (UserService), f
 For an explanation of the 'TwitterReauthentication' config section, see:
 
 https://github.com/leob/ionic-quickstarter/wiki/Setting-up-Twitter-authentication-with-Firebase
+
+## Setting up your Firebase database
+
+In order for the quickstarter app to work properly with Firebase, configure your Firebase instance as described below.
+
+### Configuring security rules for Firebase
+
+The quickstarter app will store user data under the node "users" in your Firebase database. To secure this, it is highly recommended to create Security Rules for your Firebase instance.
+
+To do this, go into the Firebase console, open your Firebase instance (Firebase URL), click on the "Security and Rules" option at the left side, paste the following JSON snippet into the 'FIREBASE RULES' editor, and click on "Save Rules":
+
+```
+{
+  "rules": {
+    ".read": "auth != null",
+    ".write": "auth != null",
+    "users": {
+      "$uid": {
+        ".write": "auth != null && auth.uid == $uid"
+      }
+    }
+  }
+}
+```
+
+### Configuring authentication for Firebase
+
+Firebase supports multiple authentication providers, e.g. "Email and Password", "Twitter", "Facebook" and so on. The quickstarter app supports two of these ("Email and Password" and "Twitter"). In order to use them you must enable them for your Firebase instance.
+
+To do this, go into the Firebase console, open your Firebase instance (Firebase URL), click on the "Login and Auth" option at the left side, click on the "Email and Password" tab, and select the checkbox "Enable Email & Password Authentication".
+
+If you want to use Twitter authentication then click on the "Twitter" tab, select the checkbox "Enable Twitter Authentication", and enter your Twitter API Key and your Twitter API Secret. For details, see: https://github.com/leob/ionic-quickstarter/wiki/Setting-up-Twitter-authentication-with-Firebase.
+
+
