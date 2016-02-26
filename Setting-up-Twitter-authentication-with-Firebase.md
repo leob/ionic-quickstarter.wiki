@@ -5,15 +5,32 @@ When setting up the quickstarter app with Firebase as the backend, you will have
 
 This is why, when running with Firebase, you will see two buttons in the login screen ("Login" and "Login with Twitter") and in the signup screen ("Signup" and "Login with Twitter").
 
-To set up the app for Twitter authentication, follow the steps outlined below.
+To set up the app for Twitter authentication, follow the steps outlined below. If you want some background on how this works, here is a good blog article (the article explains how to use the Github authentication provider with Firebase and Ionic, but exactly the same principles apply to using the Twitter authentication provider):
+
+http://blog.ionic.io/adding-social-login-with-firebase/
 
 ## Setting up Firebase
 
-First, set up Firebase as described in the following two pages:
+We assume that you've already set up the app to use Firebase as the backend, as described in the following two pages:
 
 https://github.com/leob/ionic-quickstarter/wiki/Firebase-configuration
 https://github.com/leob/ionic-quickstarter/wiki/Dev-mode-and-production-mode-configuration
 
-## Setting up Twitter
+Next, you need to create a Twitter "application" to obtain the "App ID" and "Secret Key" that you will enter in the Firebase dashboard. The section "Configuring Your Application" on the following page explains how to do this:
 
+https://www.firebase.com/docs/web/guide/login/twitter.html
+
+When you've followed these steps correctly, you should then be able to log in with Twitter by clicking on the "Login with Twitter" button in the login or signup screen of the quickstarter app.
+
+## Forcing re-authentication with the "TwitterReauthentication hack"
+
+### The issue
+
+http://stackoverflow.com/questions/34967563/reauthenticate-as-different-user-after-logout-using-ionic-and-firebase
+https://groups.google.com/forum/#!topic/firebase-angular/yt8kzTEhLY8
+http://stackoverflow.com/questions/1960957/twitter-api-logout
+
+### The solution
+
+http://stackoverflow.com/questions/1960957/twitter-api-logout/1972194#1972194
 
