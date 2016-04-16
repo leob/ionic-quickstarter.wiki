@@ -1,10 +1,10 @@
 For easier diagnostics and troubleshooting once your app is "out in the wild" (running on users' devices), you can use remote logging with Logentries. To do this, perform the following 3 steps:
 
-"""1)"""  Set the configuration parameter "tracking" to "true"
+**1)**  Set the configuration parameter "tracking" to "true"
 
-***2)***  Change ```index-template.html``` file (https://github.com/leob/ionic-quickstarter/blob/master/src/index-template.html) to activate Logentries initialization and to set your Logentries Token
+**2)**  Change ```index-template.html``` file (https://github.com/leob/ionic-quickstarter/blob/master/src/index-template.html) to activate Logentries initialization and to set your Logentries Token
 
-***3)***  Modify the Tracking service (https://github.com/leob/ionic-quickstarter/blob/master/src/js/app/util/services/tracking.service.js) to activate the "Logentries" implementation of the Tracking servce, instead of the "Dummy" implementation of the Tracking service
+**3)**  Modify the Tracking service (https://github.com/leob/ionic-quickstarter/blob/master/src/js/app/util/services/tracking.service.js) to activate the "Logentries" implementation of the Tracking servce, instead of the "Dummy" implementation of the Tracking service
 
 
 ad 1) Setting the configuration parameter "tracking" to "true"
