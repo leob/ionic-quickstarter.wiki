@@ -1,1 +1,0 @@
-For a basic explanation on how to get up and running, read [[Setting up Ionic and Cordova]] and [Installation and Usage](https://github.com/leob/ionic-quickstarter#installation-and-usage) in the README.
