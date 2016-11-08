@@ -116,6 +116,30 @@ To use this alternative faster way, follow these steps:
 
 If you now run Protractor by entering the command ```bin\run_protractor.sh``` you will see that at least the startup of Protractor is way faster.
 
+***In fact, this method (no ```npm```, and ```directConnect = true```) is so much faster that I have made this the default. The only reason to switch back to the npm/Selenium method is if you want to run your e2e tests with another browser than Chrome (e.g. Safari).***
+
+#### Issues with Selenium/Chromedriver
+
+If, when running your e2e tests (in any of the ways described above), you get an error similar to this:
+
+```
+E/launcher - Error: Server terminated early with status 11
+```
+
+then chances are that there is a problem with your Chrome driver. To verify this, run the 'chromedriver' script located in the projects ```bin``` folder, as follows:
+
+```
+bin/protractor-chromedriver.sh
+```
+
+If the Chrome driver is missing then you will an error like this:
+
+```
+bin/protractor-chromedriver.sh: ERROR: Cannot find chromedriver: bin/../node_modules/protractor/selenium/chromedriver
+```
+
+The cause of this problem is that, as a result of a Protractor/Selenium upgrade, the chromedriver binary has moved to a different path. You then need to locate this new path (```find node_modules/protractor --iname '*chromedriver*``` will do the trick) and edit the ```bin/protractor-chromedriver.sh``` script to correct the path.
+
 #### Optional parameters when running Protractor
 
 If you look at the ```bin\run_protractor.sh``` script, you will see that you can pass a number of command line arguments when running Protractor (this applies equally to both ways of running Protractor: ```npm run protractor``` and ```node_modules/protractor/bin/protractor```).
