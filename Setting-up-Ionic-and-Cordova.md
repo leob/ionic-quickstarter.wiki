@@ -55,7 +55,7 @@ npm install -g gulp
 npm install -g bower
 ```
 
-Check the installed versions by running ```ionic -v````, ```cordova -v``` and so on. On my system, on November 6 2016, this resulted in: Ionic CLI v2.1.4, Cordova v6.4.0, Gulp v3.9.1, Bower v1.8.0.
+Check the installed versions by running ```ionic -v```, ```cordova -v``` and so on. On my system, on November 6 2016, this resulted in: Ionic CLI v2.1.4, Cordova v6.4.0, Gulp v3.9.1, Bower v1.8.0.
 
 If you want to develop Ionic 2 apps too (besides Ionic 1 apps), then it is a good idea to also install Typescript (see https://blog.ionic.io/ionic-and-typings/):
 
