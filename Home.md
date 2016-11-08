@@ -7,6 +7,7 @@ For background information about the project, read my
 blog post</a>.
 
 * [[Release notes]]
+* [[Setting up nodejs/Ionic/Cordova]]
 * [[Tips and troubleshooting]]
 * [[Common recipes]]
 * [[Unit testing and E2E Testing]]
