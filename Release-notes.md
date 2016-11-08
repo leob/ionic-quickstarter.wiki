@@ -1,5 +1,14 @@
 This is a list of "releases" (tagged by date, I'm not using formal version numbering), in reverse chronological order.
 
+#### Release [2016-11-08]
+
+Somewhat of a "major" release which I've used to upgrade the Ionic framework version and make the project compatible with the Ionic CLI 2.x. Details:
+
+* Made the project compatible with Ionic CLI 2.x
+* Upgraded the Ionic framework to 1.3.2 and Angular to 1.5.3
+* Fixed a number of bugs on iOS (e.g. keyboard support, and switching the device to landscape mode)
+* Added Crosswalk for better performance and compatibility on Android (this makes your APK instantly 20 Megabytes larger but in my experience it is more than worth it)
+
 #### Release [2016-02-25]
 
 * Code refactoring/improvements of the e2e (Protractor) tests, and a unit test bugfix (thanks @argyleink for reporting the issue). TO DO: document setup/config for Firebase and Protractor on the Wiki.
