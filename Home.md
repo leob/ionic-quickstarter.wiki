@@ -8,6 +8,7 @@ blog post</a>.
 
 * [[Release notes]]
 * [[Setting up Ionic and Cordova]]
+* [[Useful commands]]
 * [[Tips and troubleshooting]]
 * [[Common recipes]]
 * [[Unit testing and E2E Testing]]
