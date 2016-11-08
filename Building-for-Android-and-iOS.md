@@ -1,3 +1,5 @@
+After you've tested the basics of your app using a browser (```ionic serve```), you will want to test it on a real device (Android or iOS) and eventually publish it to an app store. Below we explain how to do this.
+
 ### Running on an Android device (development build)
 
 To run the app on an Android device as a 'development build' ("APK file"):
